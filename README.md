@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./mountain-banner.svg" width="100%" alt="Snowy mountain panorama" />
+  <img src="./banner.png" width="100%" alt="Mountain landscape" />
 </div>
 
 <br/>
