@@ -29,35 +29,6 @@ I enjoy turning ideas into polished interfaces, building interactive experiences
   <img src="https://skillicons.dev/icons?i=html,css,js,react,ts,tailwind,php,git,vscode&theme=dark" alt="Technologies"/>
 </div>
 
-## / CURRENT FOCUS
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      **Frontend engineering**
-
-      <br/>Modern, responsive web applications and reusable UI.
-    </td>
-    <td width="50%" valign="top">
-      **Interaction & motion**
-
-      <br/>Micro-interactions, animation and polished user experiences.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      **Full-stack development**
-
-      <br/>Connecting interfaces, application logic and data.
-    </td>
-    <td width="50%" valign="top">
-      **Digital products**
-
-      <br/>Contributing to practical products and solutions at OutDept.
-    </td>
-  </tr>
-</table>
-
 <br/>
 
 <div align="center">
