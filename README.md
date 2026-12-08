@@ -1,16 +1,42 @@
-## Hi there 👋
 
-<!--
-**coldfrontd/coldfrontd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# coldfrontd
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Web Developer · Co-Founder @ OutDept
+
+Building digital products, modern interfaces
+and interactive web experiences.
+
+[Portfolio](https://your-portfolio.com) · [OutDept](https://outdept.com)
+
+</div>
+
+---
+
+## About Me
+
+I'm a web developer focused on modern web applications,
+creative interfaces and digital products.
+
+Currently working on:
+
+- **OutDept** — AI, IT and digital solutions.
+- **JayDeeWeb** — personal developer portfolio.
+- **Строка** — interactive programming education platform.
+
+## Tech Stack
+
+JavaScript · React · TypeScript · PHP · HTML5 · CSS3 · Tailwind CSS · Git
+
+## Featured Projects
+
+More projects coming soon.
+
+---
+
+<div align="center">
+
+**Building. Learning. Improving.**
+
+</div>
