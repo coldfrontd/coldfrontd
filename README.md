@@ -3,40 +3,49 @@
 
 # coldfrontd
 
-### Web Developer · Co-Founder @ OutDept
+**WEB DEVELOPER**
 
-Building digital products, modern interfaces
-and interactive web experiences.
+Developer at **[OutDept](https://outdept.com)**
 
-[Portfolio](https://your-portfolio.com) · [OutDept](https://outdept.com)
+Building modern digital experiences.
+Focused on web development, creative interfaces
+and interactive technologies.
+
+[Website](https://outdept.com)
 
 </div>
 
 ---
 
-## About Me
+### ABOUT
 
-I'm a web developer focused on modern web applications,
-creative interfaces and digital products.
+I'm a web developer interested in building
+modern web applications, clean interfaces
+and interactive digital experiences.
 
-Currently working on:
+Currently working at **OutDept**, contributing
+to web development and digital solutions.
 
-- **OutDept** — AI, IT and digital solutions.
-- **JayDeeWeb** — personal developer portfolio.
-- **Строка** — interactive programming education platform.
+### TECHNOLOGIES
 
-## Tech Stack
+<div align="center">
 
-JavaScript · React · TypeScript · PHP · HTML5 · CSS3 · Tailwind CSS · Git
+JavaScript · React · TypeScript · PHP
+HTML5 · CSS3 · Tailwind CSS · Git
 
-## Featured Projects
+</div>
 
-More projects coming soon.
+### CURRENT FOCUS
+
+- Modern frontend development
+- Interactive UI & web animations
+- Full-stack development
+- Building digital products
 
 ---
 
 <div align="center">
 
-**Building. Learning. Improving.**
+*Less noise. More creation.*
 
 </div>
