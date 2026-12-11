@@ -1,38 +1,17 @@
 <div align="center">
-  <img src="./banner.png" width="100%" alt="Mountain landscape" />
+  <h1>Anthony K.</h1>
+  <p><strong>Frontend Developer · Co-founder &amp; Head of Technology at OutDept</strong></p>
+  <p>I build interactive web interfaces and lead technical delivery at OutDept.</p>
+  <p><a href="https://www.outdept.com/about">OutDept</a> · <a href="https://www.outdept.com/cases">Team portfolio</a> · <a href="https://www.outdept.com/contact">Contact</a></p>
+  <img src="https://raw.githubusercontent.com/coldfrontd/coldfrontd/main/banner.png" width="100%" alt="Mountain landscape" />
 </div>
 
-<br/>
+## What I do
 
-<div align="center">
-  <h1>coldfrontd</h1>
-  <p><strong>WEB DEVELOPER · OUTDEPT</strong></p>
-  <p>Building modern web experiences, thoughtful interfaces<br/>and digital products.</p>
-  <a href="https://outdept.com">
-    <img src="https://img.shields.io/badge/OUTDEPT-Website-101827?style=flat-square&logo=googlechrome&logoColor=9ecbff" alt="OutDept website"/>
-  </a>
-</div>
+- **Frontend development** — responsive layouts and interactive interfaces with React, TypeScript, and Tailwind CSS.
+- **Technical leadership** — I lead OutDept’s technical department, where our team delivers web products, integrations, and automation for businesses.
 
-<br/>
+## Tech stack
 
----
-
-## / ABOUT
-
-I'm a web developer at **[OutDept](https://outdept.com)**, working on web development and digital solutions.
-
-I enjoy turning ideas into polished interfaces, building interactive experiences and exploring modern web technologies.
-
-## / TECH STACK
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,ts,tailwind,php,git,vscode&theme=dark" alt="Technologies"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <sub>LESS NOISE. MORE CREATION.</sub>
-  <br/>
-  <sub><a href="https://outdept.com">OUTDEPT</a> · coldfrontd</sub>
-</div>
+**Frontend** · TypeScript · JavaScript · React · Tailwind CSS · HTML · CSS  
+**Also work with** · PHP · Git
