@@ -5,7 +5,7 @@
 
 ## What I do
 
-### Prio · Frontend Developer
+### Prio™ · Frontend Developer
 
 I currently work as a frontend developer at **Prio**. My focus is building responsive interfaces, reusable components, and user flows that connect to backend services.
 
