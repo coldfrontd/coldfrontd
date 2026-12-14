@@ -1,7 +1,6 @@
 <div align="center">
   <h1>coldfrontd</h1>
   <p><strong>Frontend Developer at Prio · Co-founder &amp; Head of Technology at OutDept</strong></p>
-  <img src="https://raw.githubusercontent.com/coldfrontd/coldfrontd/main/banner.png" width="100%" alt="Mountain landscape" />
 </div>
 
 ## What I do
