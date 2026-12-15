@@ -1,13 +1,13 @@
 <div align="center">
   <h1>coldfrontd</h1>
-  <p><strong>Frontend Developer at Prio · Co-founder &amp; Head of Technology at OutDept</strong></p>
+  <p><strong>Frontend Developer at Prio™ · Co-founder &amp; Head of Technology at OutDept</strong></p>
 </div>
 
 ## What I do
 
 ### Prio™ · Frontend Developer
 
-I currently work as a frontend developer at **Prio**. My focus is building responsive interfaces, reusable components, and user flows that connect to backend services.
+I currently work as a frontend developer at **Prio™**. My focus is building responsive interfaces, reusable components, and user flows that connect to backend services.
 
 ### OutDept · Co-founder & Head of Technology
 
