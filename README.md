@@ -9,7 +9,7 @@
 
 I currently work as a frontend developer at **Prio™**. My focus is building responsive interfaces, reusable components, and user flows that connect to backend services.
 
-### OutDept · Co-founder & Head of Technology
+### OutDept · Head of Technical Department and Co-founder
 
 I co-founded **[OutDept](https://www.outdept.com/)** and lead its technical department. We work as an external technology team for businesses, taking projects from scoping and implementation through launch and ongoing support.
 
