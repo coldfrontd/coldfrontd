@@ -11,8 +11,10 @@ I build and maintain a marketplace analytics and operations platform at **Prio�
 
 - **Analytics interfaces** — build and refine dashboards, charts, data tables, and filters so users can find and compare the figures they need.
 - **Mobile and desktop UX** — adapt data-heavy screens for smaller devices and reuse interface patterns so navigation, controls, and layouts feel consistent across the product.
-- **Full-stack maintenance** — trace issues from browser interactions through PHP templates and API responses, then verify the affected workflows.
-- **Verification before release** — compare changes on a test environment, check desktop and mobile layouts, and exercise related workflows to catch regressions.
+- **PHP and API debugging** — follow requests through PHP handlers, inspect request payloads and server responses, and investigate failures in catalog updates, inventory intake, and scheduled tasks.
+- **Reporting and data checks** — compare report output with the data returned by the server, check date ranges and filters, and investigate slow loads and missing results.
+- **Integration reliability** — test marketplace workflows with delayed or failed responses, prevent duplicate submissions, and verify that users can retry failed operations without losing their work.
+- **Release verification** — run PHP syntax checks and automated regression checks, compare behavior on a test environment, and review the release diff for unintended changes.
 
 ### OutDept · Head of Technical Department and Co-founder
 
