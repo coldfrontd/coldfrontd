@@ -7,7 +7,12 @@
 
 ### Prio™ · Frontend Developer
 
-I currently work as a frontend developer at **Prio™**. My focus is building responsive interfaces, reusable components, and user flows that connect to backend services.
+I build and maintain the frontend of a marketplace analytics and operations platform at **Prio™**. I work on the screens people use to track sales, compare prices, and manage inventory.
+
+- **Analytics interfaces** — build and refine dashboards, charts, data tables, and filters so users can find and compare the figures they need.
+- **Mobile and desktop UX** — adapt data-heavy screens for smaller devices and reuse interface patterns so navigation, controls, and layouts feel consistent across the product.
+- **Frontend maintenance** — troubleshoot issues across JavaScript, CSS, PHP templates, and API responses, while preserving the behavior of existing workflows.
+- **Verification before release** — compare changes on a test environment, check desktop and mobile layouts, and exercise related workflows to catch regressions.
 
 ### OutDept · Head of Technical Department and Co-founder
 
