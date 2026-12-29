@@ -20,3 +20,5 @@ I co-founded OutDept and lead technical delivery. We build websites and custom a
 | Frontend | Backend & integrations | Delivery |
 | :--- | :--- | :--- |
 | TypeScript, JavaScript, React, HTML5, CSS3, Tailwind CSS | PHP, REST-style APIs, third-party integrations | Git, debugging, regression testing |
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=coldfrontd&theme=github-dark-blue)
