@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-labelledby="title description">
+  <title id="title">OutDept</title>
+  <desc id="description">Co-founder and Head of Technology. Web apps, CRM and automation. outdept.com.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#131C11"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="493" height="193" rx="4"/>
+    </clipPath>
+  </defs>
+  <rect x=".5" y=".5" width="494" height="194" rx="4.5" fill="url(#background)" stroke="#344128"/>
+  <g clip-path="url(#frame)" fill="none" stroke="#B5FF37" opacity=".14">
+    <circle cx="488" cy="6" r="52"/>
+    <circle cx="488" cy="6" r="72"/>
+    <circle cx="488" cy="6" r="92"/>
+  </g>
+  <rect x="26" y="26" width="60" height="60" rx="13" fill="#192611" stroke="#405B25"/>
+  <circle cx="56" cy="56" r="14" fill="none" stroke="#B5FF37" stroke-width="3"/>
+  <path d="M56 42h14v14m0-14L57 55" fill="none" stroke="#B5FF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+    <text x="104" y="51" fill="#F0F6E8" font-size="30" font-weight="700">OutDept</text>
+    <text x="105" y="75" fill="#B5FF37" font-size="15" font-weight="600">Co-founder &amp; Head of Technology</text>
+    <path d="M26 109h443" stroke="#344128"/>
+    <text x="26" y="138" fill="#E6EDF3" font-size="15">Web apps · CRM · Automation</text>
+    <text x="26" y="166" fill="#B5FF37" font-size="15" font-weight="600">outdept.com</text>
+    <path d="M124 165l9-9m-6 0h6v6" fill="none" stroke="#B5FF37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
