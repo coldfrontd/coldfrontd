@@ -1,7 +1,6 @@
-<h1 align="center">coldfrontd</h1>
-<p align="center"><strong>Full-Stack Developer at Prio™ · Co-founder &amp; Head of Technology at OutDept</strong></p>
+<h1><img src="profile/readme-banner.svg" width="100%" alt="coldfrontd · Full-Stack Developer at Prio™ · Co-founder and Head of Technology at OutDept" /></h1>
 
-## Prio™ · Full-stack development
+## <img src="profile/section-mark.svg" width="12" height="18" alt="" /> Prio™ · Full-stack development
 
 I build and maintain a marketplace platform for tracking sales, comparing prices, and managing inventory.
 
@@ -9,13 +8,13 @@ I build and maintain a marketplace platform for tracking sales, comparing prices
 - Debug PHP handlers, API requests, and reporting data. Improve how integrations handle failures, delayed responses, and retries.
 - Run regression checks and verify affected workflows in a test environment before release.
 
-## OutDept · Technical leadership
+## <img src="profile/section-mark.svg" width="12" height="18" alt="" /> OutDept · Technical leadership
 
 I co-founded OutDept and lead technical delivery. We build websites and custom applications, connect them to CRMs and payment systems, and automate business workflows with tools such as AI assistants and knowledge bases.
 
 [Website](https://www.outdept.com/) · [Services](https://www.outdept.com/services) · [Contact](https://www.outdept.com/contact)
 
-## Tech stack
+## <img src="profile/section-mark.svg" width="12" height="18" alt="" /> Tech stack
 
 | Frontend | Backend & integrations | Delivery |
 | :--- | :--- | :--- |
