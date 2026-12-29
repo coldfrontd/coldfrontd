@@ -1,4 +1,4 @@
-<h1><img src="profile/readme-banner.svg" width="100%" alt="coldfrontd · Full-Stack Developer at Prio™ · Co-founder and Head of Technology at OutDept" /></h1>
+<h1><img src="profile/readme-banner.svg" width="100%" alt="Anton Knipenberg · Full-Stack Developer at Prio™ · Co-founder and Head of Technology at OutDept" /></h1>
 
 ## <img src="profile/section-mark.svg" width="12" height="18" alt="" /> Prio™ · Full-stack development
 
